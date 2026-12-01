@@ -1,0 +1,20 @@
+{
+  "name": "pyinstaller",
+  "package": "pyinstaller",
+  "version": "1.0.0",
+  "title": "مكتبة pyinstaller — تحزيم البرامج للغة APL",
+  "description": "تحزيم البرامج. كلمات عربية للغة APL تلف حزمة PyInstaller.",
+  "entry": "pyinstaller_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyinstaller"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyinstaller"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyinstaller"
+}
