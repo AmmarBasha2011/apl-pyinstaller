@@ -1,0 +1,137 @@
+{
+ "lib": "pyinstaller",
+ "top": "PyInstaller",
+ "roots": [
+  "PyInstaller"
+ ],
+ "title": "مكتبة pyinstaller — تحزيم البرامج للغة APL",
+ "funcs": 323,
+ "consts": 67,
+ "dropped_for_unresolvable_path": [
+  {
+   "name": "باي_انستولر_هوكس_بر_جد_مودول_مسار_هوك_بي_رث_وتيلس_بر_جد_مودول_مسار",
+   "path": "PyInstaller.hooks.pre_find_module_path.hook-_pyi_rth_utils.pre_find_module_path"
+  },
+  {
+   "name": "باي_انستولر_هوكس_بر_جد_مودول_مسار_هوك_بي_سبلاش_بر_جد_مودول_مسار",
+   "path": "PyInstaller.hooks.pre_find_module_path.hook-pyi_splash.pre_find_module_path"
+  },
+  {
+   "name": "باي_انستولر_هوكس_بر_جد_مودول_مسار_هوك_تكينتير_بر_جد_مودول_مسار",
+   "path": "PyInstaller.hooks.pre_find_module_path.hook-tkinter.pre_find_module_path"
+  },
+  {
+   "name": "باي_انستولر_هوكس_بر_جد_مودول_مسار_هوك_ديستوتيلس_بر_جد_مودول_مسار",
+   "path": "PyInstaller.hooks.pre_find_module_path.hook-distutils.pre_find_module_path"
+  },
+  {
+   "name": "باي_انستولر_هوكس_بر_ساف_يمبورت_مودول_هوك_جي_بر_ساف_يمبورت_مودول",
+   "path": "PyInstaller.hooks.pre_safe_import_module.hook-gi.pre_safe_import_module"
+  },
+  {
+   "name": "باي_انستولر_هوكس_بر_ساف_يمبورت_مودول_هوك_ديستوتيلس_بر_ساف_يمبورت_مودول",
+   "path": "PyInstaller.hooks.pre_safe_import_module.hook-distutils.pre_safe_import_module"
+  },
+  {
+   "name": "باي_انستولر_هوكس_هوك_تكينتير_هوك",
+   "path": "PyInstaller.hooks.hook-_tkinter.hook"
+  },
+  {
+   "name": "باي_انستولر_هوكس_هوك_سقلالتشيمي_هوك",
+   "path": "PyInstaller.hooks.hook-sqlalchemy.hook"
+  },
+  {
+   "name": "باي_انستولر_هوكس_هوك_ماتبلوتليب_مبل_بيانات_دير",
+   "path": "PyInstaller.hooks.hook-matplotlib.mpl_data_dir"
+  },
+  {
+   "name": "باي_انستولر_هوكس_بر_جد_مودول_مسار_هوك_بي_رث_وتيلس_باكاجيباث",
+   "path": "PyInstaller.hooks.pre_find_module_path.hook-_pyi_rth_utils.PACKAGEPATH"
+  },
+  {
+   "name": "باي_انستولر_هوكس_بر_جد_مودول_مسار_هوك_بي_سبلاش_باكاجيباث",
+   "path": "PyInstaller.hooks.pre_find_module_path.hook-pyi_splash.PACKAGEPATH"
+  }
+ ],
+ "mods": [
+  "PyInstaller",
+  "PyInstaller.archive.pyz_crypto",
+  "PyInstaller.archive.readers",
+  "PyInstaller.archive.readers.CArchiveReader",
+  "PyInstaller.archive.writers",
+  "PyInstaller.building.api",
+  "PyInstaller.building.api.COLLECT",
+  "PyInstaller.building.api.EXE",
+  "PyInstaller.building.api.PKG",
+  "PyInstaller.building.api.PYZ",
+  "PyInstaller.building.build_main",
+  "PyInstaller.building.build_main.Analysis",
+  "PyInstaller.building.datastruct",
+  "PyInstaller.building.datastruct.TOC",
+  "PyInstaller.building.datastruct.Tree",
+  "PyInstaller.building.icon",
+  "PyInstaller.building.makespec",
+  "PyInstaller.building.osx",
+  "PyInstaller.building.osx.BUNDLE",
+  "PyInstaller.building.splash",
+  "PyInstaller.building.splash.Splash",
+  "PyInstaller.building.splash_templates",
+  "PyInstaller.building.utils",
+  "PyInstaller.compat",
+  "PyInstaller.configure",
+  "PyInstaller.depend.analysis",
+  "PyInstaller.depend.analysis.PyiModuleGraph",
+  "PyInstaller.depend.bindepend",
+  "PyInstaller.depend.bytecode",
+  "PyInstaller.depend.dylib",
+  "PyInstaller.depend.dylib.MatchList",
+  "PyInstaller.depend.imphook",
+  "PyInstaller.depend.imphook.AdditionalFilesCache",
+  "PyInstaller.depend.imphook.ModuleHook",
+  "PyInstaller.depend.imphook.ModuleHookCache",
+  "PyInstaller.depend.imphookapi",
+  "PyInstaller.depend.imphookapi.PostGraphAPI",
+  "PyInstaller.depend.imphookapi.PreSafeImportModuleAPI",
+  "PyInstaller.depend.utils",
+  "PyInstaller.exceptions",
+  "PyInstaller.lib.modulegraph.find_modules",
+  "PyInstaller.lib.modulegraph.modulegraph",
+  "PyInstaller.lib.modulegraph.modulegraph.AliasNode",
+  "PyInstaller.lib.modulegraph.modulegraph.BUILTIN_MODULE",
+  "PyInstaller.lib.modulegraph.modulegraph.BaseModule",
+  "PyInstaller.lib.modulegraph.modulegraph.InvalidRelativeImport",
+  "PyInstaller.lib.modulegraph.modulegraph.ModuleGraph",
+  "PyInstaller.lib.modulegraph.modulegraph.NAMESPACE_PACKAGE",
+  "PyInstaller.lib.modulegraph.modulegraph.Node",
+  "PyInstaller.lib.modulegraph.modulegraph.Script",
+  "PyInstaller.lib.modulegraph.util",
+  "PyInstaller.loader.pyimod01_archive",
+  "PyInstaller.loader.pyimod01_archive.ZlibArchiveReader",
+  "PyInstaller.loader.pyimod03_ctypes",
+  "PyInstaller.loader.pyimod04_pywin32",
+  "PyInstaller.log",
+  "PyInstaller.utils.cliutils.archive_viewer",
+  "PyInstaller.utils.cliutils.archive_viewer.ArchiveViewer",
+  "PyInstaller.utils.cliutils.bindepend",
+  "PyInstaller.utils.cliutils.grab_version",
+  "PyInstaller.utils.cliutils.makespec",
+  "PyInstaller.utils.cliutils.set_version",
+  "PyInstaller.utils.hooks",
+  "PyInstaller.utils.hooks.conda",
+  "PyInstaller.utils.hooks.conda.Distribution",
+  "PyInstaller.utils.hooks.conda.PackagePath",
+  "PyInstaller.utils.hooks.django",
+  "PyInstaller.utils.hooks.gi",
+  "PyInstaller.utils.hooks.gi.GiModuleInfo",
+  "PyInstaller.utils.hooks.qt",
+  "PyInstaller.utils.hooks.qt.QtLibraryInfo",
+  "PyInstaller.utils.hooks.setuptools",
+  "PyInstaller.utils.hooks.setuptools.SetuptoolsInfo",
+  "PyInstaller.utils.hooks.tcl_tk",
+  "PyInstaller.utils.hooks.tcl_tk.TclTkInfo",
+  "PyInstaller.utils.misc",
+  "PyInstaller.utils.run_tests",
+  "PyInstaller.utils.win32.winmanifest",
+  "PyInstaller.utils.win32.winutils"
+ ]
+}
