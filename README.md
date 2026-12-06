@@ -24,7 +24,7 @@ pip install pyinstaller
 
 ## الكلمات اللي بتضيفها
 
-**401 عنصراً عربياً** (الدوال: 332، الثوابت: 69).
+**390 عنصراً عربياً** (الدوال: 323، الثوابت: 67).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -238,15 +238,6 @@ pip install pyinstaller
 | `باي_انستولر_ليب_مودوليجراف_مودوليجراف_ينفاليد_ساورك_مودول` | `PyInstaller.lib.modulegraph.modulegraph.InvalidSourceModule` | دالة |
 | `باي_انستولر_ليب_مودوليجراف_مودوليجراف_ينفاليد_كومبيليد_مودول` | `PyInstaller.lib.modulegraph.modulegraph.InvalidCompiledModule` | دالة |
 | `باي_انستولر_ليب_مودوليجراف_وتيل_كرر_ينستروكتيونس` | `PyInstaller.lib.modulegraph.util.iterate_instructions` | دالة |
-| `باي_انستولر_هوكس_بر_جد_مودول_مسار_هوك_بي_رث_وتيلس_بر_جد_مودول_مسار` | `PyInstaller.hooks.pre_find_module_path.hook-_pyi_rth_utils.pre_find_module_path` | دالة |
-| `باي_انستولر_هوكس_بر_جد_مودول_مسار_هوك_بي_سبلاش_بر_جد_مودول_مسار` | `PyInstaller.hooks.pre_find_module_path.hook-pyi_splash.pre_find_module_path` | دالة |
-| `باي_انستولر_هوكس_بر_جد_مودول_مسار_هوك_تكينتير_بر_جد_مودول_مسار` | `PyInstaller.hooks.pre_find_module_path.hook-tkinter.pre_find_module_path` | دالة |
-| `باي_انستولر_هوكس_بر_جد_مودول_مسار_هوك_ديستوتيلس_بر_جد_مودول_مسار` | `PyInstaller.hooks.pre_find_module_path.hook-distutils.pre_find_module_path` | دالة |
-| `باي_انستولر_هوكس_بر_ساف_يمبورت_مودول_هوك_جي_بر_ساف_يمبورت_مودول` | `PyInstaller.hooks.pre_safe_import_module.hook-gi.pre_safe_import_module` | دالة |
-| `باي_انستولر_هوكس_بر_ساف_يمبورت_مودول_هوك_ديستوتيلس_بر_ساف_يمبورت_مودول` | `PyInstaller.hooks.pre_safe_import_module.hook-distutils.pre_safe_import_module` | دالة |
-| `باي_انستولر_هوكس_هوك_تكينتير_هوك` | `PyInstaller.hooks.hook-_tkinter.hook` | دالة |
-| `باي_انستولر_هوكس_هوك_سقلالتشيمي_هوك` | `PyInstaller.hooks.hook-sqlalchemy.hook` | دالة |
-| `باي_انستولر_هوكس_هوك_ماتبلوتليب_مبل_بيانات_دير` | `PyInstaller.hooks.hook-matplotlib.mpl_data_dir` | دالة |
 | `باي_انستولر_وتيلس_شغّل_تيستس_باثس_إلى_تيست` | `PyInstaller.utils.run_tests.paths_to_test` | دالة |
 | `باي_انستولر_وتيلس_شغّل_تيستس_شغّل_بيتيست` | `PyInstaller.utils.run_tests.run_pytest` | دالة |
 | `باي_انستولر_وتيلس_كليوتيلس_ارتشيف_فيوير_ارتشيف_فيوير` | `PyInstaller.utils.cliutils.archive_viewer.ArchiveViewer` | دالة |
@@ -419,8 +410,6 @@ pip install pyinstaller
 | `باي_انستولر_ليب_مودوليجراف_مودوليجراف_ابسولوت_OR_ريلاتيف_يمبورت_LEVEL` | `PyInstaller.lib.modulegraph.modulegraph.ABSOLUTE_OR_RELATIVE_IMPORT_LEVEL` | ثابت |
 | `باي_انستولر_ليب_مودوليجراف_مودوليجراف_ابسولوت_يمبورت_LEVEL` | `PyInstaller.lib.modulegraph.modulegraph.ABSOLUTE_IMPORT_LEVEL` | ثابت |
 | `باي_انستولر_ليب_مودوليجراف_مودوليجراف_افتراضي_يمبورت_LEVEL` | `PyInstaller.lib.modulegraph.modulegraph.DEFAULT_IMPORT_LEVEL` | ثابت |
-| `باي_انستولر_هوكس_بر_جد_مودول_مسار_هوك_بي_رث_وتيلس_باكاجيباث` | `PyInstaller.hooks.pre_find_module_path.hook-_pyi_rth_utils.PACKAGEPATH` | ثابت |
-| `باي_انستولر_هوكس_بر_جد_مودول_مسار_هوك_بي_سبلاش_باكاجيباث` | `PyInstaller.hooks.pre_find_module_path.hook-pyi_splash.PACKAGEPATH` | ثابت |
 | `باي_انستولر_هوميباث` | `PyInstaller.HOMEPATH` | ثابت |
 | `باي_انستولر_وتيلس_هوكس_تكل_تك_تكل_تك_معلومات_TCL_روتنام` | `PyInstaller.utils.hooks.tcl_tk.TclTkInfo.TCL_ROOTNAME` | ثابت |
 | `باي_انستولر_وتيلس_هوكس_تكل_تك_تكل_تك_معلومات_TK_روتنام` | `PyInstaller.utils.hooks.tcl_tk.TclTkInfo.TK_ROOTNAME` | ثابت |
