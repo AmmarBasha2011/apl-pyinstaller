@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة pyinstaller للغة APL
 
 تحزيم البرامج. كلمات عربية للغة APL تلف حزمة Python الحقيقية `PyInstaller`.
